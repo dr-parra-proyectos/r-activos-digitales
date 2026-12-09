@@ -4,7 +4,7 @@ Recursos educativos, científicos y tecnológicos del Dr. Parra.
 Biblioteca pública de materiales seleccionados. Sitio oficial: [Dr. Parra](https://dr-parra-ia.netlify.app/).
 
 ## Catálogo
-Consulta [CATALOGO.md](CATALOGO.md) y [catalogo.json](catalogo.json). Por ahora no hay recursos registrados como publicados en este repositorio. Las categorías son espacios de organización, no anuncios de disponibilidad.
+Consulta [CATALOGO.md](CATALOGO.md) y [catalogo.json](catalogo.json). El catálogo registra recursos publicados y autorizados. Las categorías sin recursos siguen en preparación.
 
 - [Inteligencia artificial](inteligencia-artificial/README.md)
 - [Medicina y carrera internacional](medicina/README.md)

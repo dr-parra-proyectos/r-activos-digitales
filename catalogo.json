@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "categories": [
     {
       "id": "inteligencia-artificial",
@@ -43,5 +43,18 @@
       "path": "publicaciones/"
     }
   ],
-  "assets": []
+  "assets": [
+    {
+      "id": "sheng-libre-2026",
+      "category": "aplicaciones",
+      "title": "SHENG · Vida que se cultiva",
+      "version": "1.4",
+      "author": "Fernando Junior Parra Uchasara",
+      "date": "2026-12-08",
+      "source": "Edición libre 2026 de SHENG; referencias educativas incluidas en la aplicación.",
+      "license": "Acceso gratuito para uso personal y educativo. Se permite compartir el enlace oficial. La modificación, redistribución y explotación comercial requieren autorización del titular, respetando los derechos de terceros.",
+      "url": "https://dr-parra-ia.netlify.app/apps/sheng/index.html",
+      "status": "published"
+    }
+  ]
 }

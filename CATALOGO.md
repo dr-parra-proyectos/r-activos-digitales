@@ -1,6 +1,6 @@
 # Catálogo de activos digitales
 
-Estado: inicializado el 2026-12-01. **No hay activos registrados como publicados.**
+Estado: inicializado el 2026-12-01. **SHENG es el primer activo publicado.**
 
 - [Inteligencia artificial](inteligencia-artificial/README.md)
 - [Medicina y carrera internacional](medicina/README.md)
@@ -15,3 +15,6 @@ Fuente estructurada: [catalogo.json](catalogo.json). Cada incorporación requier
 
 ## Incorporación de recursos
 Solo se registran recursos publicados y autorizados. Para preparar una ficha, usar [plantilla](plantillas/FICHA-ACTIVO.md), mantener su registro en `catalogo.json` y verificarlo con `python scripts/validar_catalogo.py`. No declarar materiales en preparación como disponibles. El validador no visita los destinos.
+
+## SHENG — edición libre v1.4
+- [SHENG · Vida que se cultiva](aplicaciones/sheng-libre-2026/README.md) · Aplicaciones educativas · acceso gratuito.
