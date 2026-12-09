@@ -1,4 +1,6 @@
-# activos-digitales
+# R-Activos-digitales
+
+Repositorio público: [dr-parra-proyectos/r-activos-digitales](https://github.com/dr-parra-proyectos/r-activos-digitales).
 Recursos educativos, científicos y tecnológicos del Dr. Parra.
 
 Biblioteca pública de materiales seleccionados. Sitio oficial: [Dr. Parra](https://dr-parra-ia.netlify.app/).
