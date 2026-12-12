@@ -8,7 +8,7 @@
 - Idioma de la aplicación: español.
 - Público: estudiantes, profesionales de salud y personas interesadas.
 - [Abrir aplicación gratuita](https://dr-parra-ia.netlify.app/apps/sheng/index.html)
-- [Descargar edición sin conexión](https://dr-parra-ia.netlify.app/apps/sheng/sheng-libre.zip)
+- Modalidad de distribución: acceso gratuito en línea. La descarga ZIP deja de ofrecerse en este catálogo.
 
 ## Descripción
 Cinco jornadas educativas, nueve fichas de Medicina Tradicional China, ocho movimientos de Baduanjin, avatar vegetal y autocuidado opcional. Sin cuentas ni encuestas; progreso almacenado localmente. No se conecta con el estudio científico.
@@ -18,4 +18,4 @@ Acceso gratuito para uso personal y educativo. Se permite compartir el enlace of
 Las referencias educativas se encuentran en la aplicación. La gratuidad no implica licencia de código abierto. Se respetan los derechos de terceros.
 
 ## Verificación y alcance
-En la fecha indicada se verificaron los hashes del archivo inicial y del ZIP desplegados frente a la versión local, y las pruebas estáticas de integridad. No se afirma eficacia clínica ni validación independiente. Contenido educativo; no sustituye la atención profesional.
+Registro histórico del 2026-12-08: se verificaron los hashes del archivo inicial y del ZIP entonces desplegado frente a la versión local, y las pruebas estáticas de integridad. El 2026-12-12 se retiró la referencia de descarga del catálogo. No se ha verificado nuevamente el despliegue en esta actualización documental. No se afirma eficacia clínica ni validación independiente. Contenido educativo; no sustituye la atención profesional.
